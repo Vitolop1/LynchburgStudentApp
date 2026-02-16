@@ -1,35 +1,157 @@
-This is a Kotlin Multiplatform project targeting Android, iOS.
+# 📱 Lynchburg Student App
 
-* [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - [commonMain](./composeApp/src/commonMain/kotlin) is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    the [iosMain](./composeApp/src/iosMain/kotlin) folder would be the right place for such calls.
-    Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./composeApp/src/jvmMain/kotlin)
-    folder is the appropriate location.
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.0-purple?logo=kotlin&logoColor=white)](https://kotlinlang.org)
+[![Compose Multiplatform](https://img.shields.io/badge/Compose-Multiplatform-blue?logo=jetpackcompose&logoColor=white)](https://www.jetbrains.com/lp/compose-multiplatform/)
+[![Android](https://img.shields.io/badge/Android-Supported-green?logo=android&logoColor=white)](https://developer.android.com)
+[![iOS](https://img.shields.io/badge/iOS-Compatible-black?logo=apple&logoColor=white)](https://developer.apple.com)
+[![Platform](https://img.shields.io/badge/Platform-Cross--Platform-orange)]()
+[![Status](https://img.shields.io/badge/Status-Active%20Development-success)]()
 
-* [/iosApp](./iosApp/iosApp) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
-
-### Build and Run Android Application
-
-To build and run the development version of the Android app, use the run configuration from the run widget
-in your IDE’s toolbar or build it directly from the terminal:
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:assembleDebug
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:assembleDebug
-  ```
-
-### Build and Run iOS Application
-
-To build and run the development version of the iOS app, use the run configuration from the run widget
-in your IDE’s toolbar or open the [/iosApp](./iosApp) directory in Xcode and run it from there.
+Official cross-platform mobile application for the **University of Lynchburg**, built using **Kotlin Multiplatform**.
 
 ---
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+# 🚀 Overview
+
+The Lynchburg Student App is designed to centralize and simplify the student experience by providing access to academic and administrative tools in one modern mobile application.
+
+This project uses a **single Kotlin codebase** to target:
+
+- Android
+- iOS
+
+ensuring maximum scalability and maintainability.
+
+---
+
+# ✨ Features
+
+Planned and in development:
+
+• Courses access  
+• Academic calendar  
+• Tuition & fees tracking  
+• Faculty directory  
+• Notifications  
+• University resources  
+
+---
+
+# 🧠 Tech Stack
+
+## Languages
+
+Kotlin
+
+## Frameworks
+
+Kotlin Multiplatform  
+Compose Multiplatform  
+Android SDK  
+SwiftUI
+
+## Tools
+
+Android Studio  
+Xcode  
+Gradle  
+Git  
+GitHub  
+
+---
+
+# 📂 Project Structure
+
+```
+LynchburgStudentApp
+│
+├── composeApp
+│   ├── commonMain
+│   ├── androidMain
+│   ├── iosMain
+│
+├── iosApp
+│
+└── gradle
+```
+
+---
+
+# 📱 Supported Platforms
+
+| Platform | Status |
+|--------|--------|
+| Android | Supported |
+| iOS | Compatible |
+| Windows | Development |
+| macOS | Required for iOS build |
+
+---
+
+# ▶️ Running the Project
+
+## Android (Windows)
+
+```
+.\gradlew.bat :composeApp:assembleDebug
+```
+
+## Android (Mac / Linux)
+
+```
+./gradlew :composeApp:assembleDebug
+```
+
+Run directly from Android Studio.
+
+---
+
+## iOS
+
+Open:
+
+```
+iosApp/
+```
+
+in Xcode and run.
+
+(macOS required)
+
+---
+
+# 🎯 Vision
+
+This project aims to become the official mobile companion app for University of Lynchburg students.
+
+Future goals:
+
+• App Store deployment  
+• Google Play deployment  
+• Backend integration  
+• Real-time data  
+
+---
+
+# 👨‍💻 Author
+
+Vito Loprestti
+
+Computer Science Student  
+University of Lynchburg
+
+GitHub:
+
+https://github.com/Vitolop1
+
+---
+
+# ⭐ Status
+
+Active Development
+
+---
+
+# 📌 Repository
+
+https://github.com/Vitolop1/LynchburgStudentApp
