@@ -1,4 +1,4 @@
-package com.vitoloprestti.lynchburgapp
+﻿package com.vitoloprestti.lynchburgapp.features.home
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Card
@@ -9,24 +9,23 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun App() {
-    MaterialTheme {
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            Text(
-                text = "Lynchburg Student App",
-                style = MaterialTheme.typography.titleLarge
-            )
+fun HomeScreen() {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Text(
+            text = "Lynchburg Student App",
+            style = MaterialTheme.typography.titleLarge
+        )
 
-            FeatureCard("My ID", "Show your student ID")
-            FeatureCard("Schedule", "Today’s classes + locations")
-            FeatureCard("Dining", "Menu preview + hours")
-            FeatureCard("Campus Map", "Find buildings fast")
-        }
+        FeatureCard("My ID", "Show your student ID")
+        FeatureCard("Schedule", "Today’s classes + locations")
+        FeatureCard("Dining", "Menu preview + hours")
+        FeatureCard("Campus Map", "Find buildings fast")
+        FeatureCard("Directory", "Find professor offices")
     }
 }
 
