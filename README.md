@@ -1,157 +1,198 @@
-# 📱 Lynchburg Student App
+<div align="center">
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.0-purple?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![Compose Multiplatform](https://img.shields.io/badge/Compose-Multiplatform-blue?logo=jetpackcompose&logoColor=white)](https://www.jetbrains.com/lp/compose-multiplatform/)
-[![Android](https://img.shields.io/badge/Android-Supported-green?logo=android&logoColor=white)](https://developer.android.com)
-[![iOS](https://img.shields.io/badge/iOS-Compatible-black?logo=apple&logoColor=white)](https://developer.apple.com)
-[![Platform](https://img.shields.io/badge/Platform-Cross--Platform-orange)]()
-[![Status](https://img.shields.io/badge/Status-Active%20Development-success)]()
+# 🎓 Lynchburg Student App
 
-Official cross-platform mobile application for the **University of Lynchburg**, built using **Kotlin Multiplatform**.
+<img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Compose_Multiplatform-1.6-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android-Supported-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/iOS-Compatible-000000?style=for-the-badge&logo=apple&logoColor=white"/>
+<img src="https://img.shields.io/badge/Status-Active_Development-FF6B35?style=for-the-badge"/>
 
----
+<br/>
+<br/>
 
-# 🚀 Overview
+> **One app. One codebase. Every tool a Lynchburg student needs.**
 
-The Lynchburg Student App is designed to centralize and simplify the student experience by providing access to academic and administrative tools in one modern mobile application.
+The official cross-platform mobile companion for students at the **University of Lynchburg** — built from scratch with Kotlin Multiplatform, running natively on Android and iOS from a single shared codebase.
 
-This project uses a **single Kotlin codebase** to target:
-
-- Android
-- iOS
-
-ensuring maximum scalability and maintainability.
+<br/>
 
 ---
 
-# ✨ Features
+</div>
 
-Planned and in development:
+## 🧭 What Is This?
 
-• Courses access  
-• Academic calendar  
-• Tuition & fees tracking  
-• Faculty directory  
-• Notifications  
-• University resources  
+The Lynchburg Student App is a passion project turned into something real. Built entirely by a CS student *at* the University of Lynchburg, for students *at* the University of Lynchburg.
+
+No more jumping between five different portals. No more opening a browser just to check your schedule. Everything you need as a student — grades, dining, maps, events, your ID — in one clean, fast, native app.
 
 ---
 
-# 🧠 Tech Stack
+## ✨ Features
 
-## Languages
-
-Kotlin
-
-## Frameworks
-
-Kotlin Multiplatform  
-Compose Multiplatform  
-Android SDK  
-SwiftUI
-
-## Tools
-
-Android Studio  
-Xcode  
-Gradle  
-Git  
-GitHub  
+| Feature | Description | Status |
+|---|---|---|
+| 🏠 Home Dashboard | Quick access hub for everything | ✅ Live |
+| 🪪 Student ID | Digital student ID card | ✅ Live |
+| 📅 Schedule | Your full class schedule at a glance | ✅ Live |
+| 🍽️ Dining | Campus dining menus & hours | ✅ Live |
+| 🗺️ Campus Map | Interactive University of Lynchburg map | ✅ Live |
+| 📊 Grades | Academic performance tracker | ✅ Live |
+| 🏆 Athletics | Hornets sports scores & schedules | ✅ Live |
+| 🎉 Events | Campus events & activities | ✅ Live |
+| 👨‍🏫 Professor Finder | Find faculty & contact info | ✅ Live |
+| 🔒 Security | Campus safety & emergency contacts | ✅ Live |
+| 💰 Tuition | Fees, payments & financial info | ✅ Live |
+| 💻 Virtual Classroom | LMS integration | ✅ Live |
+| ⚙️ Settings | App preferences & customization | ✅ Live |
 
 ---
 
-# 📂 Project Structure
+## 🧠 Tech Stack
 
 ```
-LynchburgStudentApp
+Language        →  Kotlin 2.0
+UI Framework    →  Compose Multiplatform
+Architecture    →  Feature-based modular structure
+Platforms       →  Android + iOS (single codebase)
+Build System    →  Gradle (KTS)
+IDE             →  Android Studio / Xcode
+Version Control →  Git + GitHub
+```
+
+This project uses **zero cross-platform compromises** — Compose Multiplatform renders native UI on both Android and iOS, meaning there's no WebView, no React Native bridge, no Cordova. Pure native performance from a single Kotlin codebase.
+
+---
+
+## 📂 Project Structure
+
+```
+LynchburgStudentApp/
 │
-├── composeApp
-│   ├── commonMain
-│   ├── androidMain
-│   ├── iosMain
+├── composeApp/
+│   ├── commonMain/
+│   │   ├── kotlin/
+│   │   │   └── com.vitoloprestti.lynchburgapp/
+│   │   │       ├── app/                  # Root App + navigation
+│   │   │       │   └── model/            # AppSections, routes
+│   │   │       └── features/             # One folder per feature
+│   │   │           ├── home/
+│   │   │           ├── schedule/
+│   │   │           ├── dining/
+│   │   │           ├── grades/
+│   │   │           ├── athletics/
+│   │   │           ├── events/
+│   │   │           ├── id/
+│   │   │           ├── lms/
+│   │   │           ├── map/
+│   │   │           ├── professors/
+│   │   │           ├── security/
+│   │   │           ├── settings/
+│   │   │           └── tuition/
+│   │   └── composeResources/             # Shared assets & icons
+│   │
+│   ├── androidMain/                      # Android-specific entry point
+│   └── iosMain/                          # iOS-specific entry point
 │
-├── iosApp
-│
-└── gradle
+├── iosApp/                               # Xcode project
+└── gradle/                               # Build config
 ```
 
 ---
 
-# 📱 Supported Platforms
+## 🚀 Running the Project
 
-| Platform | Status |
-|--------|--------|
-| Android | Supported |
-| iOS | Compatible |
-| Windows | Development |
-| macOS | Required for iOS build |
+### Android
 
----
+**Option 1 — Android Studio (recommended)**
+Just open the project and hit ▶️ Run.
 
-# ▶️ Running the Project
-
-## Android (Windows)
-
-```
+**Option 2 — Terminal (Windows)**
+```bash
 .\gradlew.bat :composeApp:assembleDebug
 ```
 
-## Android (Mac / Linux)
-
-```
+**Option 3 — Terminal (Mac / Linux)**
+```bash
 ./gradlew :composeApp:assembleDebug
 ```
 
-Run directly from Android Studio.
+---
+
+### iOS
+
+> ⚠️ Requires macOS + Xcode installed.
+
+Open `iosApp/` in Xcode and hit Run, or:
+
+```bash
+./gradlew :composeApp:iosDeployIphone
+```
 
 ---
 
-## iOS
+## 📱 Platform Support
 
-Open:
+| Platform | Status | Notes |
+|---|---|---|
+| Android | ✅ Fully Supported | Tested on physical device |
+| iOS | 🔄 Compatible | Requires macOS to build |
+| macOS | 🛠️ Planned | Compose Desktop target |
+| Windows | 🛠️ Planned | Compose Desktop target |
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Core navigation system
+- [x] All 13 feature screens
+- [x] Custom bottom navigation bar
+- [x] Splash screen
+- [x] Material3 theming (University colors)
+- [ ] Backend API integration
+- [ ] Real-time data (dining, grades, events)
+- [ ] Push notifications
+- [ ] Dark mode
+- [ ] Google Play deployment
+- [ ] App Store deployment
+- [ ] Official University adoption 👀
+
+---
+
+## 🎯 Vision
+
+This started as a personal project. The goal is for it to become the **official mobile app** of the University of Lynchburg.
+
+Every student should have instant access to everything they need — schedule, grades, campus map, events — without logging into three different websites. This app is that vision, built natively, built properly, built to last.
+
+---
+
+## 👨‍💻 Author
+
+<div align="center">
+
+**Vito Loprestti**
+Computer Science Student — University of Lynchburg
+
+[![GitHub](https://img.shields.io/badge/GitHub-Vitolop1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vitolop1)
+
+</div>
+
+---
+
+## 📌 Repository
 
 ```
-iosApp/
-```
-
-in Xcode and run.
-
-(macOS required)
-
----
-
-# 🎯 Vision
-
-This project aims to become the official mobile companion app for University of Lynchburg students.
-
-Future goals:
-
-• App Store deployment  
-• Google Play deployment  
-• Backend integration  
-• Real-time data  
-
----
-
-# 👨‍💻 Author
-
-Vito Loprestti
-
-Computer Science Student  
-University of Lynchburg
-
-GitHub:
-
-https://github.com/Vitolop1
-
----
-
-# ⭐ Status
-
-Active Development
-
----
-
-# 📌 Repository
-
 https://github.com/Vitolop1/LynchburgStudentApp
+```
+
+---
+
+<div align="center">
+
+Made with ❤️ at the University of Lynchburg
+
+*Go Hornets 🐝*
+
+</div>
